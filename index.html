@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Your Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="/assets/image.png" height="70px" width="185px" alt="">
+        </div>
+        <div class="user-info">
+            <div class="user-avatar">
+                <img id="avtar" src="/assets/avtar.png" width="40px" height="40px" alt="">
+                <p id="name">Dr. John Doe</p>
+                <i class="fa-solid fa-angle-down" id="down"></i>
+                <i class="fa-solid fa-bars" id="bars"></i>
+                <img id="side" src="/assets/image copy.png" height="50px" width="50px" alt="">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <h1>Create Your Profile</h1>
+
+            <form>
+                <div class="form-section">
+                    <h2>Your Name</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" placeholder="First Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" placeholder="Last Name">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h2>Contact Details</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="Email">
+                        </div>
+                        <div class="form-group">
+                            <label for="mobile">Mobile No</label>
+                            <input type="tel" id="mobile" placeholder="Mobile No">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h2>Select Primary Role:</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="role">Role</label>
+                            <select id="role">
+                                <option value="" disabled selected>Select</option>
+                                <option value="specialist">Specialist</option>
+                                <option value="owner">Owner</option>
+                                <option value="partner">Partner</option>
+                                <option value="associate">Associate</option>
+                                <option value="others">Others</option>
+                                <option value="practice-success-director">Practice Success Director</option>
+                                <option value="strategic-growth-partner">Strategic Growth Partner</option>
+                                <option value="treatment-consultant">Treatment Consultant</option>
+                                <option value="custom-role">Custom Role</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="specialistType">Specialist Type</label>
+                            <select id="specialistType">
+                                <option value="" disabled selected>Select</option>
+                                <option value="participants">Participants</option>
+                                <option value="endodontist">Endodontist</option>
+                                <option value="oral-surgeon">Oral Surgeon</option>
+                                <option value="prosthodontist">Prosthodontist</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="isProducer">
+                        <label for="isProducer">Is this user a producer?</label>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h2>Location</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="location1">Select Location</label>
+                            <select id="location1">
+                                <option value="" disabled selected>Select</option>
+                                <option value="location1">Location 1</option>
+                                <option value="location2">Location 2</option>
+                                <option value="location3">Location 3</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="location2">Select</label>
+                            <select id="location2">
+                                <option value="" disabled selected>Select</option>
+                                <option value="option1">Option 1</option>
+                                <option value="option2">Option 2</option>
+                                <option value="option3">Option 3</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="button-group">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="submit" class="submit-btn">Submit</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+
+</html>
